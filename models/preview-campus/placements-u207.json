@@ -1,0 +1,19 @@
+[
+ {
+  "uid": "u207",
+  "tag": "public_u207",
+  "file": "u207-public.glb?v=1",
+  "name": "北区体操房（候选 · 仅体量）",
+  "cx": 153.31,
+  "cy": 342.38,
+  "H": 8,
+  "bbox": [
+   -26.17,
+   -17.4,
+   25.72,
+   17.34
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]

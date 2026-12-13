@@ -1,0 +1,19 @@
+[
+ {
+  "uid": "u043",
+  "tag": "arcade_u043",
+  "file": "u043-arcade.glb?v=3",
+  "name": "图文信息中心弧形前场（候选弧廊）",
+  "cx": 485.77,
+  "cy": 88.17,
+  "H": 4.8,
+  "bbox": [
+   -23.51,
+   -23.63,
+   22.25,
+   16.04
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]

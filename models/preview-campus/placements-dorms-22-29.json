@@ -1,0 +1,383 @@
+[
+ {
+  "uid": "u093",
+  "tag": "dorm_u093",
+  "file": "u093-dorm-g1.glb",
+  "name": "22 号楼（候选 · 参数化）",
+  "cx": -123.99,
+  "cy": -81.65,
+  "H": 16.2,
+  "floors": 6,
+  "roof": "flat",
+  "bbox": [
+   -25.09,
+   -11.9,
+   25.25,
+   15.93
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u108",
+  "tag": "dorm_u108",
+  "file": "u108-dorm-g1.glb",
+  "name": "23 号楼（候选 · 参数化）",
+  "cx": -185.31,
+  "cy": -104.62,
+  "H": 15.5,
+  "floors": 6,
+  "roof": "flat",
+  "bbox": [
+   -25.08,
+   -11.9,
+   25.26,
+   15.93
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u111",
+  "tag": "dorm_u111",
+  "file": "u111-dorm-g1.glb",
+  "name": "25 号楼（候选 · 参数化）",
+  "cx": -137.05,
+  "cy": -48.75,
+  "H": 15.2,
+  "floors": 6,
+  "roof": "flat",
+  "bbox": [
+   -25.08,
+   -11.91,
+   25.26,
+   15.92
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u123",
+  "tag": "dorm_u123",
+  "file": "u123-dorm-p1.glb",
+  "name": "26 号楼（候选 · 参数化）",
+  "cx": -197.18,
+  "cy": -71.9,
+  "H": 16.2,
+  "floors": 6,
+  "roof": "flat",
+  "bbox": [
+   -25.08,
+   -11.9,
+   25.26,
+   15.93
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u094",
+  "tag": "dorm_u094",
+  "file": "u094-dorm-g1.glb",
+  "name": "27 号楼（候选 · 参数化）",
+  "cx": -88.87,
+  "cy": 6.72,
+  "H": 16.7,
+  "floors": 6,
+  "roof": "flat",
+  "bbox": [
+   -25.09,
+   -11.9,
+   25.26,
+   15.92
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u109",
+  "tag": "dorm_u109",
+  "file": "u109-dorm-g1.glb",
+  "name": "28 号楼（候选 · 参数化）",
+  "cx": -149.16,
+  "cy": -15.8,
+  "H": 16.7,
+  "floors": 6,
+  "roof": "flat",
+  "bbox": [
+   -25.09,
+   -11.91,
+   25.25,
+   15.92
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u124",
+  "tag": "dorm_u124",
+  "file": "u124-dorm-p1.glb",
+  "name": "29 号楼（候选 · 参数化）",
+  "cx": -209.84,
+  "cy": -39,
+  "H": 16.5,
+  "floors": 6,
+  "roof": "flat",
+  "bbox": [
+   -25.09,
+   -11.91,
+   25.26,
+   15.92
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u127",
+  "tag": "dorm_u127",
+  "file": "u127-dorm-g1.glb",
+  "name": "31 号楼（候选 · 依 22m 内轮廓匹配，待核）",
+  "cx": -217.88,
+  "cy": 41.12,
+  "H": 18.7,
+  "floors": 6,
+  "roof": "flat",
+  "bbox": [
+   -49,
+   -22.34,
+   29.96,
+   15.52
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u113",
+  "tag": "dorm_u113",
+  "file": "u113-dorm-g1.glb",
+  "name": "32 号楼（候选 · 依 22m 内轮廓匹配，待核）",
+  "cx": -163.03,
+  "cy": 106.91,
+  "H": 19.2,
+  "floors": 5,
+  "roof": "flat",
+  "bbox": [
+   -27.82,
+   -14.99,
+   39.11,
+   22.51
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u129",
+  "tag": "dorm_u129",
+  "file": "u129-dorm-g1.glb",
+  "name": "33 号楼（候选 · 依 22m 内轮廓匹配，待核）",
+  "cx": -250.7,
+  "cy": 71.06,
+  "H": 24.4,
+  "floors": 6,
+  "roof": "flat",
+  "bbox": [
+   -30.41,
+   -16.07,
+   47.32,
+   20.66
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u112",
+  "tag": "dorm_u112",
+  "file": "u112-dorm-g1.glb",
+  "name": "34 号楼（候选 · 依 22m 内轮廓匹配，待核）",
+  "cx": -147.11,
+  "cy": 150.12,
+  "H": 18,
+  "floors": 5,
+  "roof": "flat",
+  "bbox": [
+   -28.65,
+   -15.71,
+   28.64,
+   15.71
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u125",
+  "tag": "dorm_u125",
+  "file": "u125-dorm-g1.glb",
+  "name": "35 号楼（候选 · 依 22m 内轮廓匹配，待核）",
+  "cx": -210.2,
+  "cy": 126.27,
+  "H": 16.8,
+  "floors": 6,
+  "roof": "flat",
+  "bbox": [
+   -24.8,
+   -13.94,
+   24.8,
+   13.95
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u126",
+  "tag": "dorm_u126",
+  "file": "u126-dorm-r1.glb",
+  "name": "37 号楼（候选 · 按 OSM 环贴合 r1，高度待核）",
+  "cx": -219.48,
+  "cy": 168.73,
+  "H": 20.6,
+  "floors": 6,
+  "roof": "flat",
+  "bbox": [
+   -25.89,
+   -16.6,
+   25.9,
+   16.61
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u128",
+  "tag": "dorm_u128",
+  "file": "u128-dorm-b1.glb",
+  "name": "30 号楼（候选 · 换用较大轮廓，待核）",
+  "cx": -227.59,
+  "cy": -3.46,
+  "H": 17.1,
+  "floors": 5,
+  "roof": "flat",
+  "bbox": [
+   -26.28,
+   -14.45,
+   26.28,
+   14.45
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u136",
+  "tag": "dorm_u136",
+  "file": "u136-dorm-g1.glb",
+  "name": "38号楼（候选 · 记录 62060，原误标 36 号楼）",
+  "cx": -278.01,
+  "cy": 146.23,
+  "H": 18.1,
+  "floors": 5,
+  "roof": "flat",
+  "bbox": [
+   -25.88,
+   -16.68,
+   25.88,
+   16.68
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u131",
+  "tag": "cand_39",
+  "file": "u131-dorm-g1.glb",
+  "name": "39号楼（候选 · 按记录 620xx 定位）",
+  "cx": -233.0,
+  "cy": 205.7,
+  "H": 18.6,
+  "bbox": [
+   -258.4,
+   189.3,
+   -207.6,
+   222.2
+  ],
+  "kind": "candidate"
+ },
+ {
+  "uid": "u134",
+  "tag": "cand_40",
+  "file": "u134-dorm-g1.glb",
+  "name": "40号楼（候选 · 按记录 620xx 定位）",
+  "cx": -292.0,
+  "cy": 182.7,
+  "H": 18.6,
+  "bbox": [
+   -317.9,
+   166.0,
+   -266.2,
+   199.3
+  ],
+  "kind": "candidate"
+ },
+ {
+  "uid": "u130",
+  "tag": "cand_41",
+  "file": "u130-dorm-g1.glb",
+  "name": "41号楼（候选 · 按记录 620xx 定位）",
+  "cx": -247.1,
+  "cy": 242.1,
+  "H": 19.6,
+  "bbox": [
+   -273.9,
+   224.2,
+   -220.3,
+   259.9
+  ],
+  "kind": "candidate"
+ },
+ {
+  "uid": "u133",
+  "tag": "cand_42",
+  "file": "u133-dorm-g1.glb",
+  "name": "42号楼（候选 · 按记录 620xx 定位）",
+  "cx": -305.9,
+  "cy": 219.4,
+  "H": 18.6,
+  "bbox": [
+   -332.3,
+   202.6,
+   -279.5,
+   236.2
+  ],
+  "kind": "candidate"
+ },
+ {
+  "uid": "u132",
+  "tag": "cand_43",
+  "file": "u132-dorm-g1.glb",
+  "name": "43号楼（候选 · 按记录 620xx 定位）",
+  "cx": -259.1,
+  "cy": 287.5,
+  "H": 19.6,
+  "bbox": [
+   -286.8,
+   268.9,
+   -231.4,
+   306.0
+  ],
+  "kind": "candidate"
+ },
+ {
+  "uid": "u010",
+  "tag": "cand_44",
+  "file": "u010-dorm-g1.glb",
+  "name": "44号楼（候选 · 按记录 620xx 定位）",
+  "cx": -317.9,
+  "cy": 257.0,
+  "H": 19.6,
+  "bbox": [
+   -345.6,
+   239.2,
+   -290.2,
+   274.8
+  ],
+  "kind": "candidate"
+ }
+]

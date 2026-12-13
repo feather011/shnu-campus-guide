@@ -1,0 +1,19 @@
+[
+ {
+  "uid": "u153",
+  "tag": "public_u153",
+  "file": "u153-public.glb?v=1",
+  "name": "酒店实训中心（候选 · 仅体量）",
+  "cx": -42.31,
+  "cy": -423.39,
+  "H": 15.6,
+  "bbox": [
+   -34.79,
+   -28.5,
+   34.79,
+   28.49
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]

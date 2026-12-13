@@ -1,0 +1,28 @@
+{
+  "campusModel": "campus-facades-b7.glb",
+  "manifests": [
+    "placements-u062.json",
+    "placements-u043.json",
+    "placements-u055.json",
+    "placements-u042.json",
+    "placements-u065.json",
+    "placements-u212.json",
+    "placements-u060.json",
+    "placements-u059.json",
+    "placements-u205.json",
+    "placements-u073.json",
+    "placements-u074.json",
+    "placements-u076.json",
+    "placements-u026.json",
+    "placements-u153.json",
+    "placements-u207.json",
+    "placements-u050.json",
+    "placements-student-center.json",
+    "placements-theatre.json",
+    "placements-facades.json",
+    "placements-landmarks-b1.json",
+    "placements-u097.json",
+    "placements-u156-b2.json",
+    "placements-dorms-22-29.json"
+  ]
+}

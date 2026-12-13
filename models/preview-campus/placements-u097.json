@@ -1,0 +1,27 @@
+[
+ {
+  "uid": "u097",
+  "tag": "dorm_u097",
+  "file": "u097-v20.glb",
+  "name": "24 号楼（宿舍样板）",
+  "cx": -76.530625,
+  "cy": -26.541875,
+  "H": 18.72,
+  "floors": 6,
+  "roof": "gable-arc",
+  "bbox": [
+   -25.079375,
+   -11.908125,
+   25.260625,
+   15.921875
+  ],
+  "kind": "candidate",
+  "preserveColor": true,
+  "meta": {
+   "heightSource": "model: u097-v20.glb bbox y 18.72 m（实测）",
+   "floorsSource": "model: 构建参数 --floors 6；照片 62026 目视 6 层",
+   "roofSource": "model: --gable 1（弧形山墙）；照片 62026 山墙为弧形",
+   "conflicts": "buildings.json 记录 h=16.2 保留不改动，仅记录差异"
+  }
+ }
+]

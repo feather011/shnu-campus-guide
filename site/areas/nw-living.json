@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "area": "nw-living",
+  "label": "西北生活区（14 栋）",
+  "bbox": [-345.6, 83.1, -40.9, 360.3],
+  "layoutRef": "/shnu-campus-guide/models/zone/layout.json",
+  "uids": ["u115","u120","u114","u132","u118","u090","u010","u130","u133","u131","u134","u126","u112","u096"],
+  "baseLawn": true,
+  "plazas": [
+    { "id": "canteen-forecourt", "anchor": { "building": "u096" }, "depth": 20, "maxWidth": 34, "basis": "推定：食堂主入口前的集散广场（无图纸，按入口开间与退距推定）" },
+    { "id": "dorm-cluster-yard", "rect": { "at": [-196.0, 250.0], "size": [46, 30], "rot": 0 }, "basis": "风格化：三排宿舍之间的公共硬地，用于组织步行与停留" }
+  ],
+  "walks": [],
+  "lawns": [],
+  "courtyards": [
+    { "id": "yard-1", "rect": { "at": [-196.0, 250.0], "size": [46, 30], "rot": 0 }, "inset": 5, "basis": "风格化：庭院草坪，位于公共硬地外围" }
+  ],
+  "entrances": {},
+  "connector": { "maxLength": 70, "width": 2.4 },
+  "evidence": [
+    { "level": "osm-geometry", "note": "14 栋轮廓来自 OSM/Overture 经审计的 ring（layout.json）" },
+    { "level": "inferred", "note": "建筑入口取最长边中点外法线方向（推定，未经现场核对）" },
+    { "level": "stylised", "note": "广场、庭院、连接步道的尺寸与位置为风格化生成" }
+  ]
+}

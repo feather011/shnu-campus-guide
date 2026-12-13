@@ -1,0 +1,19 @@
+[
+ {
+  "uid": "u076",
+  "tag": "dining_u076",
+  "file": "u076-dining.glb?v=2",
+  "name": "玉兰苑 D（候选 · 仅体量）",
+  "cx": 192.88,
+  "cy": 255.5,
+  "H": 11.3,
+  "bbox": [
+   -8.33,
+   -6.53,
+   8.33,
+   6.53
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]

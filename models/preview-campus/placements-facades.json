@@ -1,0 +1,201 @@
+[
+ {
+  "uid": "u096",
+  "name": "紫藤苑",
+  "tag": "canteen_u096",
+  "file": "u096-canteen-v10.glb",
+  "kb": 415.2,
+  "cx": -81.6,
+  "cy": 106.9,
+  "H": 9,
+  "floors": 2,
+  "roof": "flat",
+  "bbox": [
+   -32.7,
+   -23.8,
+   40.7,
+   45
+  ]
+ },
+ {
+  "uid": "u023",
+  "tag": "cand_t5",
+  "file": "u023-teaching-v3.glb",
+  "name": "第五教学大楼（候选 v1 · 按照片 62695）",
+  "cx": 636.8,
+  "cy": 97.6,
+  "H": 22.2,
+  "bbox": [
+   -30.2,
+   -17.8,
+   54.8,
+   24.3
+  ],
+  "kind": "candidate"
+ },
+ {
+  "uid": "table-tennis-hall",
+  "tag": "cand_tt_hall",
+  "file": "table-tennis-hall-v2.glb",
+  "name": "乒乓房（候选 v1 · 按占位轮廓 + 双坡顶）",
+  "cx": 139,
+  "cy": 284.5,
+  "H": 8.6,
+  "bbox": [
+   -11,
+   -21.5,
+   11,
+   21.5
+  ],
+  "kind": "candidate",
+  "meta": {
+   "source": "building-placeholders.json id=table-tennis-hall（校方总图局部配准，轮廓与高度为首轮占位估计）",
+   "evidence": "占位轮廓 22×43 m、h=7；本候选仅按该轮廓成形，未核实真实立面"
+  }
+ },
+ {
+  "uid": "all-weather-sports",
+  "tag": "cand_aw_hall",
+  "file": "all-weather-sports-v1.glb",
+  "name": "风雨操场（候选 v1 · 按占位轮廓 + 双坡顶）",
+  "cx": 177.1,
+  "cy": 304.5,
+  "H": 11.2,
+  "bbox": [
+   -38,
+   -31.5,
+   38,
+   31.5
+  ],
+  "kind": "candidate",
+  "meta": {
+   "source": "building-placeholders.json id=all-weather-sports（校方总图局部配准，首轮占位估计）",
+   "evidence": "占位轮廓约 76×63 m、h=9；候选仅按该轮廓成形，立面未核实"
+  }
+ },
+ {
+  "uid": "tourism-complex",
+  "tag": "cand_tourism_complex",
+  "file": "tourism-complex-v1.glb",
+  "name": "旅专综合楼（候选 v1 · 占位轮廓 + 双坡顶）",
+  "cx": -300.11,
+  "cy": -277.28,
+  "H": 14.2,
+  "bbox": [
+   -36,
+   -21.3,
+   36,
+   21.3
+  ],
+  "kind": "candidate",
+  "meta": {
+   "source": "building-placeholders.json id=tourism-complex（校方总图局部配准，首轮占位估计）",
+   "evidence": "仅按占位轮廓成形，立面未核实"
+  }
+ },
+ {
+  "uid": "sea-museum",
+  "tag": "cand_sea_museum",
+  "file": "sea-museum-v1.glb",
+  "name": "海地博物馆（候选 v1 · 占位轮廓 + 双坡顶）",
+  "cx": -240.73,
+  "cy": -357.13,
+  "H": 14.4,
+  "bbox": [
+   -25.9,
+   -25.7,
+   25.9,
+   25.7
+  ],
+  "kind": "candidate",
+  "meta": {
+   "source": "building-placeholders.json id=sea-museum（校方总图局部配准，首轮占位估计）",
+   "evidence": "仅按占位轮廓成形，立面未核实"
+  }
+ },
+ {
+  "uid": "begonia",
+  "tag": "cand_begonia",
+  "file": "begonia-v1.glb",
+  "name": "海棠苑（候选 v1 · 占位轮廓 + 双坡顶）",
+  "cx": -351.78,
+  "cy": -353.96,
+  "H": 9.8,
+  "bbox": [
+   -24.9,
+   -18.7,
+   24.9,
+   18.7
+  ],
+  "kind": "candidate",
+  "meta": {
+   "source": "building-placeholders.json id=begonia（首轮占位估计）",
+   "evidence": "仅按占位轮廓成形，立面未核实"
+  }
+ },
+ {
+  "uid": "north-stand",
+  "tag": "cand_north_stand",
+  "file": "north-stand-r1.glb",
+  "name": "北区操场司令台（候选 v1 · 阶梯看台 + 顶棚 + 栏杆）",
+  "cx": 202.2,
+  "cy": 378.18,
+  "H": 5,
+  "bbox": [
+   -13.6,
+   -19.68,
+   5.8,
+   16.32
+  ],
+  "kind": "candidate",
+  "meta": {
+   "source": "building-placeholders.json id=north-stand（18x35，h=5）",
+   "evidence": "阶梯/顶棚为示意；朝向按“面向东侧跑道”设置"
+  },
+  "preserveColor": true
+ },
+ {
+  "uid": "courier",
+  "tag": "cand_courier",
+  "file": "courier-v5.glb",
+  "name": "快递服务中心（候选 · 位置示意，依据官方 3D：紫藤苑南侧临河）",
+  "cx": -100,
+  "cy": 70,
+  "H": 4.8,
+  "bbox": [
+   -6,
+   -4.5,
+   6,
+   4.5
+  ],
+  "kind": "candidate",
+  "preserveColor": true,
+  "meta": {
+   "source": "官方 3D 地图 fx-courier.png",
+   "positionSource": "相对位置：紫藤苑(u096)南侧、临运河；坐标经“避让道路/水体/建筑”搜索后取 (-100,70)，仍为示意",
+   "evidence": "单层、坡顶带采光带、南侧小门廊；12×9 m 目视估计"
+  }
+ },
+ {
+  "uid": "south-stand",
+  "tag": "cand_south_stand",
+  "file": "south-stand-r1.glb",
+  "name": "南区田径场看台（候选 v1 · 依据官方 3D 西侧彩色座椅）",
+  "cx": 85.66,
+  "cy": -116.87,
+  "H": 5,
+  "bbox": [
+   -12.89,
+   -17.43,
+   5.11,
+   13.97
+  ],
+  "kind": "candidate",
+  "preserveColor": true,
+  "meta": {
+   "source": "官方 3D fx-default：南田径场西侧橙/蓝座椅看台",
+   "positionSource": "跑道西侧、u198/u187 之间的空地；坐标示意",
+   "evidence": "座席橙下蓝上，与北区看台同一构件"
+  }
+ }
+]

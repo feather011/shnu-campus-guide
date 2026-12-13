@@ -1,0 +1,46 @@
+[
+ {
+  "uid": "theatre",
+  "tag": "ph_theatre",
+  "file": "theatre-long-v15.glb",
+  "name": "上师大剧院（候选 v14 · 按官方比例 90×32 重做）",
+  "cx": 739.65,
+  "cy": 377.29,
+  "H": 21.0,
+  "bbox": [
+   -45.6,
+   -16.6,
+   45.6,
+   22.0
+  ],
+  "kind": "candidate",
+  "preserveColor": true,
+  "meta": {
+   "source": "官方 3D fx-theatre（长条厅堂、红坡顶、单侧玻璃棚）",
+   "sizeEvidence": "按官方图比例取 90×32、h16+坡5；未获竣工图",
+   "positionSource": "沿用原中心 (739.65,377.29)，长边沿东西向；门柱需另行重定位",
+   "status": "比例示意，尺寸未量"
+  }
+ },
+ {
+  "uid": "theatre-gate",
+  "tag": "ph_theatre_gate",
+  "file": "theatre-gate-v2.glb",
+  "name": "剧院门前门柱与铁艺围栏（候选 · 位置示意，依据照片 64965 门前构图）",
+  "cx": 739.65,
+  "cy": 410.0,
+  "H": 4.7,
+  "bbox": [
+   -13.3,
+   -0.9,
+   13.3,
+   0.9
+  ],
+  "kind": "candidate",
+  "preserveColor": true,
+  "meta": {
+   "positionSource": "新北立面 y≈393.9、雨棚至 y≈402；门柱置于雨棚外 8 m（示意）",
+   "period": "待核（照片未标年代）"
+  }
+ }
+]

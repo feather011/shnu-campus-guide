@@ -1,0 +1,19 @@
+[
+ {
+  "uid": "u059",
+  "tag": "teaching_u059",
+  "file": "u059-teaching-v6.glb",
+  "name": "第二教学楼（候选 · 仅体量）",
+  "cx": 385.03,
+  "cy": 395.95,
+  "H": 22.6,
+  "bbox": [
+   -36.81,
+   -20.26,
+   36.8,
+   20.26
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]

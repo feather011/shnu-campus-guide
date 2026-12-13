@@ -1,0 +1,19 @@
+[
+ {
+  "uid": "u050",
+  "tag": "library_u050",
+  "file": "u050-library.glb?v=2",
+  "name": "图文信息中心主楼（照片参考 · 高度推定）",
+  "cx": 476.18,
+  "cy": 107.65,
+  "H": 36.4,
+  "bbox": [
+   -62.4,
+   -42.37,
+   55.85,
+   39.69
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]

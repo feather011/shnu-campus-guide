@@ -1,0 +1,19 @@
+[
+ {
+  "uid": "u042",
+  "tag": "admin_u042",
+  "file": "u042-admin.glb?v=1",
+  "name": "行政楼／经济楼（候选 · 仅体量，身份待核）",
+  "cx": 496.98,
+  "cy": -168.77,
+  "H": 14.6,
+  "bbox": [
+   -14.5,
+   -10.99,
+   14.5,
+   10.99
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "uid": "hospital",
+  "tag": "ph_hospital",
+  "file": "ph-hospital-v7.glb",
+  "name": "校医院（候选 · 红坡顶、圆角楼、双层前廊）",
+  "cx": 585.99,
+  "cy": 259.81,
+  "H": 15.0,
+  "bbox": [
+   -22.18,
+   -28.64,
+   21.42,
+   31.19
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "u175",
+  "tag": "canteen_u175",
+  "file": "u175-canteen-v16.glb",
+  "name": "金桂苑（候选 · 坡顶及拱廊，入口朝向待核）",
+  "cx": 11.31,
+  "cy": 329.21,
+  "H": 20.9,
+  "bbox": [
+   -22.4,
+   -30.25,
+   32.49,
+   14.96
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "library-tower",
+  "tag": "ph_libtower",
+  "file": "library-tower-v6.glb",
+  "name": "图文信息中心钟楼（候选 · 底模缺此特征，叠加）",
+  "cx": 500.0,
+  "cy": 134.0,
+  "H": 41.0,
+  "bbox": [
+   -3.7,
+   -3.7,
+   3.7,
+   3.7
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "dorm-gate",
+  "tag": "ph_dormgate",
+  "file": "dorm-gate-v2.glb",
+  "name": "宿舍园区大门（候选 · 铁艺门/门柱/门禁牌，按照片 62030）",
+  "cx": -154.6,
+  "cy": -93.6,
+  "H": 3.6,
+  "bbox": [
+   -5.2,
+   -0.8,
+   5.2,
+   0.8
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "campus-gate-south",
+  "tag": "ph_sgate",
+  "file": "campus-gate-south-v2.glb",
+  "name": "南大门（候选 · 名牌墙+伸缩门+门卫室，按照片 63234）",
+  "cx": 625.3,
+  "cy": -235.1,
+  "H": 6.0,
+  "bbox": [
+   -20.0,
+   -3.5,
+   20.0,
+   3.0
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ },
+ {
+  "uid": "campus-gate-east",
+  "tag": "ph_egate",
+  "file": "campus-gate-east-v1.glb",
+  "name": "东大门（候选 · 双柱+横梁+门卫室，按照片 63247）",
+  "cx": 690.8,
+  "cy": 239.6,
+  "H": 13.5,
+  "bbox": [
+   -15.0,
+   -5.0,
+   15.0,
+   3.0
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]

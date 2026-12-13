@@ -1,0 +1,19 @@
+[
+ {
+  "uid": "u062",
+  "tag": "preview_u062_polish",
+  "file": "u062-glazed.glb",
+  "name": "第四教学楼（候选模型 · 第1批打磨）",
+  "cx": 319.013,
+  "cy": 35.842,
+  "H": 23.4,
+  "bbox": [
+   -57.4,
+   -55.4,
+   79.1,
+   52
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]

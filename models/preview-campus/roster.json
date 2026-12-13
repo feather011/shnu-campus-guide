@@ -1,0 +1,319 @@
+[
+ {
+  "id": "t1",
+  "name": "第一教学楼",
+  "uids": [
+   "u060"
+  ],
+  "status": "candidate",
+  "profile": "teaching",
+  "note": "Overture 候选轮廓（confidence medium，面积 773 m²）；层数与立面待照片核对。"
+ },
+ {
+  "id": "t2",
+  "name": "第二教学楼",
+  "uids": [
+   "u059"
+  ],
+  "status": "candidate",
+  "profile": "teaching",
+  "note": "候选轮廓（medium，1214 m²）；与一教相邻，需现场确认归属。"
+ },
+ {
+  "id": "t3",
+  "name": "第三教学楼",
+  "uids": [
+   "u055"
+  ],
+  "status": "candidate",
+  "profile": "teaching",
+  "note": "候选轮廓（medium，910 m²）；特征库另有同名条目，待合并口径。"
+ },
+ {
+  "id": "t4",
+  "name": "第四教学楼",
+  "uids": [
+   "u062"
+  ],
+  "status": "known",
+  "profile": "teaching",
+  "note": "已有 4C.2 候选形体与立面（8 体量 / 66 条墙边）。全校预览加装示意窗框与不透明窗面；窗型、轮廓和 16.8 m 檐口仍为推定。",
+  "heightM": 27.4,
+  "heightNote": "候选模型总高 27.4 m（钟楼攒尖顶）；主体檐口 16.8 m"
+ },
+ {
+  "id": "t5",
+  "name": "第五教学楼",
+  "uids": [
+   "u026"
+  ],
+  "status": "placeholder",
+  "profile": "teaching",
+  "note": "按奉贤总图补齐 A/B/C/D 及 B–C 连廊的首轮表达。同片已有轮廓和新占位合并展示，内院、边界、建筑字母和高度待核。"
+ },
+ {
+  "id": "library",
+  "name": "图文信息中心",
+  "uids": [
+   "u050",
+   "u043"
+  ],
+  "status": "candidate",
+  "profile": "public",
+  "note": "按奉贤照片还原分层红坡顶、中央玻璃立面和图书馆门头。主楼最高点约 36.4 m、弧廊高度约 4.8 m，均为模型推定。弧廊后部接入口基座，前场沿主楼中轴布置。"
+ },
+ {
+  "id": "student-center",
+  "name": "大学生发展中心",
+  "uids": [
+   "student-center"
+  ],
+  "status": "candidate",
+  "profile": "public",
+  "heightNote": "最高点 16 m，沿用首轮体量估计",
+  "note": "参照奉贤竣工实景表现白色运动馆、深色竖窗、绿化屋顶和黄色室外楼梯。保留总图候选落位；楼栋边界、入口尺寸与临河距离待核。"
+ },
+ {
+  "id": "admin",
+  "name": "行政楼／经济楼（身份待核）",
+  "uids": [
+   "u042"
+  ],
+  "status": "candidate",
+  "profile": "public",
+  "note": "候选轮廓（low，330 m²）。目录原名\"行政楼\"，另有 UID 可能对应经济楼，两者关系未确认；只做体量，未按任一名称细化。"
+ },
+ {
+  "id": "theatre",
+  "name": "上师大剧院",
+  "uids": [
+   "theatre"
+  ],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "基建处奉贤校区风貌确认建筑身份，按奉贤总图近似配准。"
+ },
+ {
+  "id": "gym",
+  "name": "体育馆",
+  "uids": [
+   "u065",
+   "u212"
+  ],
+  "status": "candidate",
+  "profile": "public",
+  "note": "奉贤总图南区体育馆一期、二期；综合运动馆连体近似。"
+ },
+ {
+  "id": "hospital",
+  "name": "校医院",
+  "uids": [
+   "hospital"
+  ],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图东门西侧红十字标注及基建处实景。红坡顶、圆角楼和双层前廊按照片表现，尺寸为推定。"
+ },
+ {
+  "id": "wisteria",
+  "name": "紫藤苑",
+  "uids": [
+   "u096"
+  ],
+  "status": "known",
+  "profile": "dining",
+  "note": "已有精细资产；层高按 2 层 × 4.5 m 推定，立面窗型待核。",
+  "heightM": 9,
+  "heightNote": "主体屋面 9 m；含女儿墙最高点 10.1 m"
+ },
+ {
+  "id": "osmanthus",
+  "name": "金桂苑",
+  "uids": [
+   "u175"
+  ],
+  "status": "candidate",
+  "profile": "dining",
+  "note": "奉贤总图金桂苑餐厅。坡顶和拱廊按照片表现，入口朝向和尺寸待核。"
+ },
+ {
+  "id": "magnolia",
+  "name": "玉兰苑",
+  "uids": [
+   "u205",
+   "u073",
+   "u074",
+   "u076"
+  ],
+  "status": "placeholder",
+  "profile": "dining",
+  "note": "奉贤总图标出两处玉兰苑餐厅。两体量先落图，边界和立面待核。"
+ },
+ {
+  "id": "begonia",
+  "name": "海棠苑",
+  "uids": [
+   "begonia"
+  ],
+  "status": "placeholder",
+  "profile": "dining",
+  "note": "奉贤总图西南虚线旅专片区附近的海棠苑标注，按总图配准，定位待现场确认。"
+ },
+ {
+  "id": "dorm21",
+  "name": "21 号楼",
+  "uids": [
+   "u156"
+  ],
+  "status": "known",
+  "profile": "dorm",
+  "note": "已有精细资产；6 层 × 3.6 m 为推定值。",
+  "heightM": 21.6,
+  "heightNote": "主体屋面 21.6 m；含女儿墙最高点 22.7 m"
+ },
+ {
+  "id": "dorm24",
+  "name": "24 号楼",
+  "uids": [
+   "u097"
+  ],
+  "status": "known",
+  "profile": "dorm",
+  "note": "校方记录支持至少五层。宿舍样板按五层表现，真实总层数、入口及屋顶形式待核。",
+  "heightM": 16.2,
+  "heightNote": "墙顶约 16.2 m；含坡顶最高约 20.09 m，均为模型值"
+ },
+ {
+  "id": "sea-museum",
+  "name": "海地博物馆",
+  "uids": [
+   "sea-museum"
+  ],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图西南旅专片区、人工湖东侧，外形近似。"
+ },
+ {
+  "id": "planetarium",
+  "name": "天象馆",
+  "uids": [],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图旅专片区天象馆，外轮廓近似。"
+ },
+ {
+  "id": "tourism-library",
+  "name": "旅专图文信息中心",
+  "uids": [],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图西南旅专片区，按周边宿舍配准。"
+ },
+ {
+  "id": "tourism-complex",
+  "name": "旅专综合楼",
+  "uids": [
+   "tourism-complex"
+  ],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图西南旅专片区，位置和形体为近似。"
+ },
+ {
+  "id": "hotel-training",
+  "name": "酒店实训中心",
+  "uids": [
+   "u153"
+  ],
+  "status": "candidate",
+  "profile": "public",
+  "note": "奉贤总图西南旅专邻区标注，外形与实训功能按地图占位。"
+ },
+ {
+  "id": "old-student-center",
+  "name": "学生活动中心（西北生活区）",
+  "uids": [],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图以西北生活区的学生活动中心另列，区别于新农河西岸新建项目。"
+ },
+ {
+  "id": "all-weather-sports",
+  "name": "风雨操场",
+  "uids": [
+   "all-weather-sports"
+  ],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图，覆盖场地先按可辨识简模表示。"
+ },
+ {
+  "id": "table-tennis-hall",
+  "name": "乒乓房",
+  "uids": [
+   "table-tennis-hall"
+  ],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图风雨操场旁，按色块近似落位。"
+ },
+ {
+  "id": "training-gym",
+  "name": "北区体操房一带",
+  "uids": [
+   "u207"
+  ],
+  "status": "candidate",
+  "profile": "public",
+  "note": "奉贤总图标体操房，现有 OSM 设施名存在差异，候选归属待确认。"
+ },
+ {
+  "id": "north-stand",
+  "name": "北区操场司令台",
+  "uids": [
+   "north-stand"
+  ],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图司令台独立标注，按看台体量近似。"
+ },
+ {
+  "id": "supplement-west",
+  "name": "西区及旅专邻区配套体量",
+  "uids": [],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图可辨识色块与既有底模对照后的新增简模。包含未单独核名的附属房、宿舍或教学体量，原地图语义和高度待复核。"
+ },
+ {
+  "id": "supplement-north",
+  "name": "北区教学生活区配套体量",
+  "uids": [],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图可辨识色块与既有底模对照后的新增简模。包含未单独核名的附属房、宿舍或教学体量，原地图语义和高度待复核。"
+ },
+ {
+  "id": "supplement-east",
+  "name": "东区配套体量",
+  "uids": [],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图可辨识色块与既有底模对照后的新增简模。包含未单独核名的附属房、宿舍或教学体量，原地图语义和高度待复核。"
+ },
+ {
+  "id": "supplement-core",
+  "name": "行政与教学核心区配套体量",
+  "uids": [],
+  "status": "placeholder",
+  "profile": "public",
+  "note": "奉贤总图可辨识色块与既有底模对照后的新增简模。包含未单独核名的附属房、宿舍或教学体量，原地图语义和高度待复核。"
+ },
+ {
+  "id": "south-stand",
+  "name": "南区田径场看台",
+  "uids": [
+   "south-stand"
+  ]
+ }
+]

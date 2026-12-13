@@ -1,0 +1,19 @@
+[
+ {
+  "uid": "u205",
+  "tag": "dining_u205",
+  "file": "u205-dining.glb?v=2",
+  "name": "玉兰苑 A（候选 · 仅体量）",
+  "cx": 145.2,
+  "cy": 229.84,
+  "H": 19.1,
+  "bbox": [
+   -13.11,
+   -22.52,
+   20.59,
+   24.63
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "uid": "student-center",
+  "tag": "ph_student-center",
+  "file": "student-center-photo.glb",
+  "name": "大学生发展中心（候选 · **尺度待核**：模型 141×80 m / 高16；phase3e 照片实测 118×34 m / 最高33.6（西5层22、中2层8.4、东8层33.6）→ 二者冲突，几何待按实测重建）",
+  "cx": -123.86,
+  "cy": -140.04,
+  "H": 16,
+  "bbox": [
+   -76.37,
+   -38.81,
+   64.74,
+   41.65
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "uid": "u055",
+  "tag": "teaching_u055",
+  "file": "u055-teaching-v3.glb",
+  "name": "第三教学楼（候选 · 按实景照片）",
+  "cx": 389.67,
+  "cy": 335.72,
+  "H": 20.3,
+  "bbox": [
+   -34.49,
+   -16.8,
+   39.43,
+   27.65
+  ],
+  "kind": "candidate",
+  "preserveColor": true
+ }
+]
